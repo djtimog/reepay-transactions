@@ -1,5 +1,9 @@
 import { useEffect, useState } from "react";
-import { transactions, type TransactionStatus } from "./data/transactions";
+import {
+  transactions,
+  type Transaction,
+  type TransactionStatus,
+} from "./data/transactions";
 import TransactionTable from "./components/TransactionTable";
 import FilterDropdown from "./components/FilterDropdown";
 
@@ -15,7 +19,7 @@ function App() {
     "All"
   );
   const [filteredTransactions, setFilteredTransactions] =
-    useState(transactions);
+    useState<Transaction[]>(transactions);
 
   useEffect(() => {
     const filteredByStatus =
