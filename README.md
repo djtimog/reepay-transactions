@@ -29,3 +29,6 @@ All code was reviewed, understood, and implemented by me.
 - Searching by transaction ID
 - Pagination for larger data sets
 - API integration for real transaction data
+
+## Demo Video
+Loom walkthrough: https://www.loom.com/share/8a5abe40e25b4562ae43248d5884110c
